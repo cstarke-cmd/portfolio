@@ -30,7 +30,7 @@
 }
 #hero .crest {
     max-width: 1264px;
-    max-height: auto;
+    max-height: 1264px;
 }
 #header {
     margin-top: 3px;
