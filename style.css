@@ -27,13 +27,13 @@
 #hero img {
     max-width: 291px;
     max-height: auto;
-
+    margin-left: -15px;
+    margin-right: -15px;
 }
 #hero .crest {
     max-width: 1264px;
     max-height: 1264px;
-    margin-left: -15px;
-    margin-right: -15px;
+    
 }
 #header {
     margin-top: 3px;
