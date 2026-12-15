@@ -49,6 +49,13 @@ html {
     margin-right: 14px;
    
 }
+.colorswitch {
+    position: fixed;
+    bottom: 14px;
+    right: 14px;
+    z-index: 9999;
+    width: 57px;
+}
 
 h1 {
     position: relative;
