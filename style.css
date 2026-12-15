@@ -84,7 +84,7 @@ h1 {
 }
 #portbg {
     margin-top: -1rem;
-    background: url('../images/portpic.png') no-repeat;
+    background: url('images/portpic.png') no-repeat;
     background-size: 100%;
     background-position: center;
     height: 440px;
@@ -115,7 +115,7 @@ body {
 }
 #ch3 .text {
     background: var(--bg);
-    background-image: url('../svg/facebg.svg');
+    background-image: url('svg/facebg.svg');
     background-repeat: no-repeat;
     background-position: bottom -50px  right -20px;
 }
@@ -245,7 +245,7 @@ padding-right: 17rem;
   padding-right: -5px;
   border: 3px solid var(--hdr);
   border-bottom-left-radius: 7px;
-  background-image: url('../svg/faceoff.svg');
+  background-image: url('svg/faceoff.svg');
   background-repeat: no-repeat;
   background-position: center right 27px;
 }
@@ -253,7 +253,7 @@ padding-right: 17rem;
   color: var(--elmt);
   border-bottom-left-radius: 7px; 
   background-color: var(--hdr);
-  background-image: url('../svg/face.svg');
+  background-image: url('svg/face.svg');
   background-repeat: no-repeat;
   background-position: center right 15px;
 }
