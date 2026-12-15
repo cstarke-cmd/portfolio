@@ -342,9 +342,9 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
     height: 50px;
-    background-color: var(--hdr);
-    color: var(--bg);
+    color: var(--body);
     font-family: 'Cute Font', sans-serif;
     font-size: 1rem;
 }
