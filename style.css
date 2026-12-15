@@ -337,3 +337,13 @@ button:hover {
     width: 100%;
     background: linear-gradient(to left, var(--bg) 80%, var(--elmt) 93%);
 }
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    background-color: var(--hdr);
+    color: var(--bg);
+    font-family: 'Cute Font', sans-serif;
+    font-size: 1rem;
+}
