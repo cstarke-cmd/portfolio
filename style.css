@@ -25,7 +25,6 @@
     background: linear-gradient(var(--elmt) 78%, var(--bg)) 100%;
 }
 #hero img {
-    gap: 14px;
     max-width: 291px;
     max-height: auto;
 }
