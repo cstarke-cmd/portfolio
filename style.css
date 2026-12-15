@@ -345,4 +345,5 @@ footer {
     color: var(--body);
     font-family: 'Cute Font', sans-serif;
     font-size: 1rem;
+    word-spacing: 93px;
 }
