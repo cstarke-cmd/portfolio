@@ -296,7 +296,7 @@ input {
     font-weight: 500;
     font-style: normal;
     color: var(--inpt);
-    background: linear-gradient(to top, var(--inbg) 60%, var(--inpt) 100%);
+    background: linear-gradient(to top, var(--inbg) 90%, var(--inpt) 100%);
 }
 
 textarea {
