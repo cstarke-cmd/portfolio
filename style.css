@@ -7,13 +7,12 @@
 --inbg: #71F76E;
 
 --body: #FFFFFF;
-
---bgd: #08CFF7;
---hdrd: #EFEFEF;
---elmtd: #81FBFB;
---inptd: #FCEBCF;
---inbgd: #F8AE30;
 }
+--bg: #08CFF7;
+--hdr: #EFEFEF;
+--elmt: #81FBFB;
+--inpt: #FCEBCF;
+--inbg: #F8AE30;
 
 * {
     box-sizing: border-box;
@@ -38,10 +37,16 @@ html {
     background-image: url('svg/facehov.svg');
     background-repeat: no-repeat;
     }
+.body :has(#theme-toggle:checked) {
+--bg: #08CFF7;
+} 
 
-    #hero :has(#theme-toggle:checked) {
-    background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
+#hero :has(#theme-toggle:checked) {
+--elmt: #81FBFB;
+--bg: #08CFF7;
 }
+
+
 #hero {
     display: flex;
     flex-wrap: nowrap;
