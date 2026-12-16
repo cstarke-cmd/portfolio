@@ -164,15 +164,12 @@ body {
     height: 489px;
     width: 492px;
     border-radius: 683px 513px 798px 620px;
+    margin-right: 53px;
+    margin-top: 85px;
     display: flex;
     z-index: 2;
-    margin-top: 0;
-    margin-bottom: 0;
-    line-height: .69;
-    color: var(--bg);
-    background: var(--hdr);
-    font-family: 'Krona One', sans-serif;
-    font-size: 1.5rem;
+    color: var(--hdr);
+    
 }
 #ch3 h3 {
     margin-top: 3rem;
