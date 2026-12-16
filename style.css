@@ -143,7 +143,7 @@ body {
     background-color: var(--bg);
 }
 .text {
-    
+    position: relative;
     width: 949px;
     height: 602px;
     margin-top: 1.5rem;
@@ -159,9 +159,20 @@ body {
     background-repeat: no-repeat;
     background-position: bottom -50px  right -20px;
 }
-#ch3 .text background-image :hover {
-    background-image: url('svg/facebgh.svg');
-    on-click: url(#hero);
+.to-top {
+    position: absolute;
+    height: 489px;
+    width: 492px;
+    border-radius: 683px 513px 798px 620px;
+    display: flex;
+    z-index: 2;
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: .69;
+    color: var(--bg);
+    background: var(--hdr);
+    font-family: 'Krona One', sans-serif;
+    font-size: 1.5rem;
 }
 #ch3 h3 {
     margin-top: 3rem;
