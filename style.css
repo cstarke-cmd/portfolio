@@ -36,6 +36,7 @@ html {
 #hero :has(#theme-toggle:checked) {
     background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
 }
+
 #hero img {
     max-width: 291px;
     max-height: auto;
