@@ -159,6 +159,10 @@ body {
     background-repeat: no-repeat;
     background-position: bottom -50px  right -20px;
 }
+#ch3 .text background-image :hover {
+    background-image: url('svg/facebgh.svg');
+    on-click: url(#hero);
+}
 #ch3 h3 {
     margin-top: 3rem;
     padding-right: 15rem;
