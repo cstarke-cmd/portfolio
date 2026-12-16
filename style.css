@@ -21,6 +21,27 @@
 html {
     scroll-behavior: smooth;
 }
+
+.colorswitch {
+    position: fixed;
+    bottom: 14px;
+    right: 14px;
+    z-index: 9999;
+    width: 57px;
+    height: 57px;
+    background-image: url('svg/facea.svg');
+    background-repeat: no-repeat;
+    user-select: none;
+}
+.colorswitch:hover {
+    cursor: pointer;
+    background-image: url('svg/facehov.svg');
+    background-repeat: no-repeat;
+    }
+
+    #hero :has(#theme-toggle:checked) {
+    background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
+}
 #hero {
     display: flex;
     flex-wrap: nowrap;
@@ -32,9 +53,6 @@ html {
     height: 100vh;
     width: 100%;
     background: linear-gradient(var(--elmt) 78%, var(--bg)) 100%;
-}
-#hero :has(#theme-toggle:checked) {
-    background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
 }
 
 #hero img {
@@ -59,22 +77,6 @@ html {
     margin-left: 14px;
     margin-right: 14px;
 }
-
-.colorswitch {
-    position: fixed;
-    bottom: 14px;
-    right: 14px;
-    z-index: 9999;
-    width: 57px;
-    height: 57px;
-    background-image: url('svg/facea.svg');
-    background-repeat: no-repeat;
-}
-.colorswitch:hover {
-    cursor: pointer;
-    background-image: url('svg/facehov.svg');
-    background-repeat: no-repeat;
-    }
 
 h1 {
     position: relative;
