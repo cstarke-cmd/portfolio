@@ -47,11 +47,9 @@ html {
     padding-right: 0px;
     margin-left: 14px;
     margin-right: 14px;
-   
 }
 .colorswitch {
     position: fixed;
-    position: absolute;
     bottom: 14px;
     right: 14px;
     z-index: 9999;
@@ -63,9 +61,8 @@ html {
 .colorswitch:hover {
     cursor: pointer;
     background-image: url('svg/facehov.svg');
-    no-repeat;
+    background-repeat: no-repeat;
     }
-}
 
 h1 {
     position: relative;
