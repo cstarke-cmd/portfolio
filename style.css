@@ -10,8 +10,8 @@
 
 --bgd: #08CFF7;
 --hdrd: #EFEFEF;
---elmtd: #81E7FB;
---inptd: #603F06;
+--elmtd: #81FBFB;
+--inptd: #FCEBCF;
 --inbgd: #F8AE30;
 }
 
@@ -32,6 +32,9 @@ html {
     height: 100vh;
     width: 100%;
     background: linear-gradient(var(--elmt) 78%, var(--bg)) 100%;
+}
+#hero:has(#theme-toggle:checked) {
+    background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
 }
 #hero img {
     max-width: 291px;
