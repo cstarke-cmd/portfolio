@@ -5,7 +5,14 @@
 --elmt: #F10E8B;
 --inpt: #076006;
 --inbg: #71F76E;
+
 --body: #FFFFFF;
+
+--bgd: #08CFF7;
+--hdrd: #EFEFEF;
+--elmtd: #81E7FB;
+--inptd: #603F06;
+--inbgd: #F8AE30;
 }
 
 * {
@@ -48,6 +55,7 @@ html {
     margin-left: 14px;
     margin-right: 14px;
 }
+
 .colorswitch {
     position: fixed;
     bottom: 14px;
@@ -55,7 +63,7 @@ html {
     z-index: 9999;
     width: 57px;
     height: 57px;
-    background-image: url('svg/face.svg');
+    background-image: url('svg/facea.svg');
     background-repeat: no-repeat;
 }
 .colorswitch:hover {
@@ -80,6 +88,7 @@ h1 {
     font-size: 10rem;
     text-align: center;
  }
+
 #header h2 {
     position: relative;
     left: 50%;
