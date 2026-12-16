@@ -33,7 +33,7 @@ html {
     width: 100%;
     background: linear-gradient(var(--elmt) 78%, var(--bg)) 100%;
 }
-#hero:has(#theme-toggle:checked) {
+#hero :has(#theme-toggle:checked) {
     background: linear-gradient(var(--elmtd) 78%, var(--bgd)) 100%;
 }
 #hero img {
