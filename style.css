@@ -51,10 +51,20 @@ html {
 }
 .colorswitch {
     position: fixed;
+    position: absolute;
     bottom: 14px;
     right: 14px;
     z-index: 9999;
     width: 57px;
+    height: 57px;
+    background-image: url('svg/face.svg');
+    background-repeat: no-repeat;
+}
+.colorswitch:hover {
+    cursor: pointer;
+    background-image: url('svg/facehov.svg');
+    no-repeat;
+    }
 }
 
 h1 {
