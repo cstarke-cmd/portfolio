@@ -8,11 +8,14 @@
 
 --body: #FFFFFF;
 }
+
+/*
 --bg: #08CFF7;
 --hdr: #EFEFEF;
 --elmt: #81FBFB;
 --inpt: #FCEBCF;
 --inbg: #F8AE30;
+*/
 
 * {
     box-sizing: border-box;
